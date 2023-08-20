@@ -34,7 +34,7 @@ All files in this collection need to be released under open licenses. The reposi
 
 <br>
 
-## Before starting
+## Before starting (only for expert)
 
 If you are using [github.dev](https://github.dev/TIT8/polimi-elettronica) or vscode on your local machine and you have a Markdown extension installed, please consider temporarily disabling the extension. This precaution is necessary to prevent potential corruption of the "[_index.md](https://github.com/TIT8/polimi-elettronica/blob/master/content/_index.md)" file.
 
