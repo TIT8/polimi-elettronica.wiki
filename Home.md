@@ -112,7 +112,7 @@ In order to contribute to the collection, you will require a GitHub account. The
 
 <br>
 
-## How this site work
+## How this site work (only for curious)
 
 Once the maintainer of the repository pushes the commit, the push will automatically trigger the Hugo workflows located in the [.github](https://github.com/TIT8/polimi-elettronica/tree/master/.github/workflows) folder. Presently, there is a configuration file named _hugo.yaml_, which instructs Github Actions on how to deploy the repository as a [GitHub Page](https://pages.github.com/) (it will take 15/20 minutes). You can find a more detailed description of the correct procedure [here](https://gohugo.io/hosting-and-deployment/hosting-on-github/).
 
