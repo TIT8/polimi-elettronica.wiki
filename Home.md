@@ -108,4 +108,4 @@ Finally, the **"public"** repository is intended solely for those who wish to vi
 
 [![Copyright violation](https://img.shields.io/badge/copyright-violation-red?style=flat)](https://github.com/valerionew/triennale-electronics-polimi/issues/new?assignees=&labels=Copyright&template=report-copyright-violation.md)
 
-[Report opening an issue](https://github.com/TIT8/polimi-elettronica/issues/new?assignees=&labels=Copyright&template=report-copyright-violation.md)
+[Open an issue](https://github.com/TIT8/polimi-elettronica/issues/new?assignees=&labels=Copyright&template=report-copyright-violation.md)
