@@ -96,14 +96,16 @@ When naming the file, consider using a format like `courseAuthor.pdf` or `course
 
 Once the maintainer of the repository pushes the commit, the push will automatically trigger the Hugo workflows located in the [.github](https://github.com/TIT8/polimi-elettronica/tree/master/.github/workflows) folder. Presently, there is a configuration file named _hugo.yaml_, which instructs Github Actions on how to deploy the repository as a [GitHub Page](https://pages.github.com/). You can find a more detailed description of the correct procedure [here](https://gohugo.io/hosting-and-deployment/hosting-on-github/).
 
+In this way we have a static site freely hosted on Github, available at this [link](https://tit8.github.io/polimi-elettronica/).
+
 If you're unfamiliar with Hugo, you can start your journey [here](https://gohugo.io/getting-started/). If you're already acquainted with it, you understand why **it's crucial for contributors not to modify any files in the repository other than those within the "content" and "static" directories**, unless it's for addressing specific issues related to Hugo's behavior.
 
 Finally, the **"public"** repository is intended solely for those who wish to view the HTML-generated code produced by Hugo. Modifying its contents will not alter the appearance of the GitHub Page.
 
 <br>
 
-## Report Copyright Violation:
+## Report Copyright Violation
 
 [![Copyright violation](https://img.shields.io/badge/copyright-violation-red?style=flat)](https://github.com/valerionew/triennale-electronics-polimi/issues/new?assignees=&labels=Copyright&template=report-copyright-violation.md)
 
-https://github.com/TIT8/polimi-elettronica/issues/new?assignees=&labels=Copyright&template=report-copyright-violation.md
+[Report opening an issue](https://github.com/TIT8/polimi-elettronica/issues/new?assignees=&labels=Copyright&template=report-copyright-violation.md)
