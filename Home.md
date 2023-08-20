@@ -59,7 +59,7 @@ In order to contribute to the collection, you will require a GitHub account. The
    * Formulary by _Mario Rossi_ - [Direct Link](https://external-link.com/resource) - [Mirror](1/Chemistry/formulary.pdf]) **(\*)**
    ```
 
-   **WARNING: YOU DON'T HAVE TO WRITE ```[Download](static/1/Chemistry/ross-chemistry.pdf)```, because Hugo will put **static/** for you in the link, 
+   **WARNING: YOU DON'T HAVE TO WRITE ```[Download](static/1/Chemistry/ross-chemistry.pdf)```, because Hugo will put **"static/"** for you in the link, 
    you have to write only the relative path from the static folder !**  
 
    If you're linking to an external resource, remember to include the asterisk that identifies such resources: `**(\*)**`.
