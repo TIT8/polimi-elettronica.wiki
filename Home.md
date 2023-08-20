@@ -1,6 +1,12 @@
 # Welcome to the polimi-elettronica wiki!
 ### Thanks to contributing at it!
 
+## Table of content
+- [Description](#description)
+- [Type of notes](#type-of-notes)
+- [General Instructions](#general-instructions)
+- [Adding Your Own File to the Collection](#adding-your-own-file-to-the-collection)
+
 <br>
 
 ## Description
@@ -20,6 +26,8 @@ On the other hand, external content refers to resources published by the author 
 **While it's always preferable to use the original source as the primary link, it's advised to save the files as mirrors.**
 
 The collection's files must be made available under open licenses. The repository's default license is Creative Commons BY-NC-SA 4.0, which applies unless otherwise specified and except for mirror files.
+
+<br>
 
 ### General Instructions
 
@@ -57,11 +65,15 @@ To contribute to the collection, you'll need a GitHub account. You'll have to cr
 
    At this point, you can review your changes and proceed to open the pull request. The proposed changes will be checked, reviewed, and added to the main repository. After a few minutes, they will be available on the page: https://TIT8/polimi-elettronica
 
+<br>
+
 ### Adding Your Own File to the Collection
 
 If possible, **include the license in the file**, preferably on the first page. If you're unsure which license to use, you can use [the default](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en), with the statement "Released under Creative Commons CC-BY-NC-SA-4.0" along with a link to the license: https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en. If you can't insert it into the file, explicitly state the license in the **pull request**.
 
 The file's name should be something like `courseAuthor.pdf` or `courseFormularyAuthor.pdf`. If your contribution consists of multiple files, consider **creating a subfolder within the course's folder**.
+
+<br>
 
 # Report Copyright Violation:
 
