@@ -27,7 +27,7 @@ To contribute to the collection, you'll need a GitHub account. You'll have to cr
 
 1. Fork the project. This will create your personal copy of this repository that you can modify.
 
-   [[https://github.com/TIT8/polimi-elettronica/tree/master/readme-media/fork.jpg|alt=fork]]
+   [[https://github.com/TIT8/polimi-elettronica/blob/master/readme-media/fork.jpg|alt=fork]]
    ![Fork button](https://github.com/TIT8/polimi-elettronica/tree/master/readme-media/fork.jpg)
 
 2. If you have files to add, use drag & drop: navigate to the course's subfolder and drag the files. You'll be asked to create a **commit**, which is the term for individual elementary changes to files in Git. Remember to give it a meaningful name! For more information, see [the section on files](##adding-your-own-file-to-the-collection).  
