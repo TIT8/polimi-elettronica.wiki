@@ -57,7 +57,9 @@ In order to contribute to the collection, you will require a GitHub account. The
 
    **WARNING: YOU DON'T HAVE TO WRITE ```[Download](static/1/Chemistry/ross-chemistry.pdf)```, because Hugo will put that for you, you have to write 
    only the relative path from the static folder !**  
-<br>
+
+   <br>
+
    If you're linking to an external resource, remember to include the asterisk that identifies such resources: `**(\*)**`.
    Proceed to make the **commit** exactly as described above, ensuring you use a meaningful name!
 4. Once you've completed the process of incorporating changes, it's time to initiate a **pull request**. This action informs me that your additions are ready for review, facilitating their integration into the page. Proceed by opening the main repository and start a pull request. 
