@@ -1,6 +1,8 @@
 # Welcome to the polimi-elettronica wiki!
 ### Thanks to contributing at it!
 
+<br>
+
 ## Table of content
 - [Description](#description)
 - [Type of notes](#type-of-notes)
@@ -10,8 +12,9 @@
 <br>
 
 ## Description
-In this wiki you will find the description of the steps to contribute to this project. 
-You are here because you want to add your notes, right? So read below and thanks again!
+This repository is the Hugo-based version of [valerionew](https://github.com/valerionew/triennale-electronics-polimi)'s repository. While the content is the same, there are some differences in how you can contribute to it compared to valerionew's repository.
+
+In this wiki, you'll discover the instructions for contributing to this project. Are you here to add your notes? If so, please read below, and thank you once again!
 
 <br>
 
@@ -79,4 +82,4 @@ The file's name should be something like `courseAuthor.pdf` or `courseFormularyA
 
 [![Copyright violation](https://img.shields.io/badge/copyright-violation-red?style=flat)](https://github.com/valerionew/triennale-electronics-polimi/issues/new?assignees=&labels=Copyright&template=report-copyright-violation.md)
 
-https://github.com/valerionew/triennale-electronics-polimi/issues/new?assignees=&labels=Copyright&template=report-copyright-violation.md
+https://github.com/TIT8/polimi-elettronica/issues/new?assignees=&labels=Copyright&template=report-copyright-violation.md
