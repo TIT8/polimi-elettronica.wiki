@@ -83,7 +83,7 @@ In order to contribute to the collection, you will require a GitHub account. The
    - If you're linking to an external resource, remember to include the asterisk that identifies such resources: `**(\*)**`.
    Proceed to make the **commit** exactly as described above, ensuring you use a meaningful name!
 
-   - If the subject you are contributing notes for does not currently exist, please ensure to include its name in the table of contents located at the beginning of the **"_index.md"** file. You can follow the instructions provided [here](https://www.markdownguide.org/extended-syntax/#linking-to-heading-ids) for linking to heading IDs. Alternatively, if you omit this step, the maintainers will take care of adding the information on your behalf. 
+   - If the subject you are contributing notes for does not currently exist, please ensure to include its name in the table of contents located at the beginning of the **"_index.md"** file. You can follow the instructions provided [here](https://www.markdownguide.org/extended-syntax/#linking-to-heading-ids) for linking to heading IDs. Alternatively, if you omit this step, the maintainers will take care of adding the information on your behalf.   
 (See the image below for an example, **please ensure that the item names are in the correct order.**)
 
    [[https://github.com/TIT8/polimi-elettronica/blob/master/wiki-media/example.png|alt=example]]  
