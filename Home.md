@@ -1,0 +1,60 @@
+# Welcome to the polimi-elettronica wiki!
+### Thanks to contributing at it!
+
+<br>
+
+## Description
+In this wiki you will find the description of the steps to contribute to this project. 
+You are here because you want to add your notes, right? So read below and thanks again!
+
+<br>
+
+## Type of notes
+In this repo, there are two types of resources:
+
+1. Files
+2. External content (links)
+
+Files can include items such as notes, forms, and diagrams. They are typically included as files when the author hasn't already made them available on the internet through their own space. 
+On the other hand, external content refers to resources published by the author elsewhere and linked within the HTML page. External content can also be included as "mirror" files in case the original source becomes unavailable. 
+**While it's always preferable to use the original source as the primary link, it's advised to save the files as mirrors.**
+
+The collection's files must be made available under open licenses. The repository's default license is Creative Commons BY-NC-SA 4.0, which applies unless otherwise specified and except for mirror files.
+
+### General Instructions
+
+To contribute to the collection, you'll need a GitHub account. You'll have to create a **fork** of this repository, which is your editable personal copy. Once you've added your contribution, you'll need to create a **pull request** so that I can incorporate your changes into the main repository, from which the visible online page is generated.
+
+1. Fork the project. This will create your personal copy of this repository that you can modify.  
+   ![Fork button](/readme-media/fork.jpg)
+2. If you have files to add, use drag & drop: navigate to the course's subfolder and drag the files. You'll be asked to create a **commit**, which is the term for individual elementary changes to files in Git. Remember to give it a meaningful name! For more information, see [the section on files](##adding-your-own-file-to-the-collection).  
+   ![Commit](/readme-media/upload-commit.jpg)
+3. Now you need to add a link to the resource so that others can find it. To do this, you'll need to add a link in the `index.html` file. Open the file and click the edit icon.  
+   ![Edit](/readme-media/file-edit.jpg)  
+   Find the section related to the course and add a line like:
+   ```
+   <li>Notes by <i>Mario Rossi</i> - <a href="1/Chemistry/rossi-chemistry.pdf" download>Download</a></li>
+   ```
+   Or:
+   ```
+   <li>Formulary by <i>Mario Rossi</i> - <a href="https://external-link.com/resource">Direct Link</a> - <a href="1/Chemistry/formulary.pdf" download>Mirror</a></li>
+   ```
+   Including a brief description and one or more links. If you're linking to an external resource, remember to include the asterisk that identifies such resources: `<b> (*) </b>`.
+   Proceed to make the **commit** exactly as described above, ensuring you use a meaningful name!
+4. Once you've finished adding changes, it's time to create a pull request. This notifies me that your additions are awaiting review, and I can integrate them into the page. Open the main repository and start a pull request.  
+   ![Pull-request](/readme-media/pull-request.jpg)  
+   Here, you'll select "Compare across forks" and choose your fork as the _head repository_.  
+   ![Compare](/readme-media/compare.jpg)  
+   At this point, you can review your changes and proceed to open the pull request. The proposed changes will be checked, reviewed, and added to the main repository. After a few minutes, they will be available on the page: https://valerionew.github.io/triennale-electronics-polimi/
+
+### Adding Your Own File to the Collection
+
+If possible, **include the license in the file**, preferably on the first page. If you're unsure which license to use, you can use [the default](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en), with the statement "Released under Creative Commons CC-BY-NC-SA-4.0" along with a link to the license: https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en. If you can't insert it into the file, explicitly state the license in the **pull request**.
+
+The file's name should be something like `courseAuthor.pdf` or `courseFormularyAuthor.pdf`. If your contribution consists of multiple files, consider **creating a subfolder within the course's folder**.
+
+# Report Copyright Violation:
+
+[![Copyright violation](https://img.shields.io/badge/copyright-violation-red?style=flat)](https://github.com/valerionew/triennale-electronics-polimi/issues/new?assignees=&labels=Copyright&template=report-copyright-violation.md)
+
+https://github.com/valerionew/triennale-electronics-polimi/issues/new?assignees=&labels=Copyright&template=report-copyright-violation.md
