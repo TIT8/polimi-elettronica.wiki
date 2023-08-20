@@ -3,15 +3,6 @@
 
 <br>
 
-## Table of content
-- [Description](#description)
-- [Type of notes](#type-of-notes)
-- [General Instructions](#general-instructions)
-- [How this site work](#how-this-site-work)
-- [Adding Your Own File to the Collection](#adding-your-own-file-to-the-collection)
-
-<br>
-
 ## Description
 **This repository is the Hugo-based version of [valerionew](https://github.com/valerionew/triennale-electronics-polimi)'s repository** and it uses the [Bear](https://github.com/janraasch/hugo-bearblog) theme. While the content is the same, there are some differences in how you can contribute to it compared to valerionew's repository. The structure of this wiki is the same as the README of valerionew's repository, so thanks [valerionew](https://github.com/valerionew).
 
