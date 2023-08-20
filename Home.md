@@ -26,11 +26,17 @@ The collection's files must be made available under open licenses. The repositor
 To contribute to the collection, you'll need a GitHub account. You'll have to create a **fork** of this repository, which is your editable personal copy. Once you've added your contribution, you'll need to create a **pull request** so that I can incorporate your changes into the main repository, from which the visible online page is generated.
 
 1. Fork the project. This will create your personal copy of this repository that you can modify.
+
    ![Fork button](https://github.com/TIT8/polimi-elettronica/tree/master/readme-media/fork.jpg)
+
 2. If you have files to add, use drag & drop: navigate to the course's subfolder and drag the files. You'll be asked to create a **commit**, which is the term for individual elementary changes to files in Git. Remember to give it a meaningful name! For more information, see [the section on files](##adding-your-own-file-to-the-collection).  
+
    ![Commit](https://github.com/TIT8/polimi-elettronica/tree/master/readme-media/upload-commit.jpg)
+
 3. Now you need to add a link to the resource so that others can find it. To do this, you'll need to add a link in the `index.html` file. Open the file and click the edit icon.  
+
    ![Edit](https://github.com/TIT8/polimi-elettronica/tree/master/readme-media/file-edit.jpg)  
+
    Find the section related to the course and add a line like:
    ```
    <li>Notes by <i>Mario Rossi</i> - <a href="1/Chemistry/rossi-chemistry.pdf" download>Download</a></li>
