@@ -49,6 +49,7 @@ To contribute to the collection, you'll need a GitHub account. You'll have to cr
    Proceed to make the **commit** exactly as described above, ensuring you use a meaningful name!
 4. Once you've finished adding changes, it's time to create a pull request. This notifies me that your additions are awaiting review, and I can integrate them into the page. Open the main repository and start a pull request.  
 
+   ![Pull request](https://github.com/TIT8/polimi-elettronica/tree/master/readme-media/pull-request.jpg)
    ![Pull-request](https://github.com/TIT8/polimi-elettronica/tree/master/readme-media/pull-request.jpg)  
 
    Here, you'll select "Compare across forks" and choose your fork as the _head repository_.  
