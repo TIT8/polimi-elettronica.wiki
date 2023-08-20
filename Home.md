@@ -61,10 +61,14 @@ In order to contribute to the collection, you will require a GitHub account. The
 
    Find the section related to the course and add a line with Markdown code like:
    ```
+   ### Chemistry (only if does not exist)
+
    * Notes by _Mario Rossi_ - [Download](1/Chemistry/rossi-chemistry.pdf)
    ```
    Or:
    ```
+   ### Chemistry (only if does not exist)
+
    * Formulary by _Mario Rossi_ - [Direct Link](https://external-link.com/resource) - [Mirror](1/Chemistry/formulary.pdf]) **(\*)**
    ```
 
