@@ -49,6 +49,8 @@ In order to contribute to the collection, you will require a GitHub account. The
 
    [[https://github.com/TIT8/polimi-elettronica/blob/master/wiki-media/add.png|alt=add]]  
 
+   - **WARNING: FILE AND FOLDER NAMES MUST NOT CONTAIN SPACES.** Instead, you can use underscores or connect words (as in the image below) for both your file and folder names. This applies to any files or folders you need to create, especially in cases where there are no existing notes for that specific subject. [Here](https://github.com/orgs/community/discussions/22534) you can find instruction on how to create a folder (**always in the "static" one) on Github.
+
    [[https://github.com/TIT8/polimi-elettronica/blob/master/wiki-media/upload-commit.png|alt=commit]]
 
 3. Next, you'll need to incorporate a link to the resource to ensure others can easily access it. To achieve this, you should insert a link within the 
