@@ -42,7 +42,7 @@ In order to contribute to the collection, you will require a GitHub account. The
 
    [[https://github.com/TIT8/polimi-elettronica/blob/master/readme-media/upload-commit.jpg|alt=commit]]
 
-3. Next, you'll need to incorporate a link to the resource to ensure others can easily access it. To achieve this, you should insert a link within the **_index.md** file located in the ==/content== folder. Begin by opening the file and clicking on the edit icon.
+3. Next, you'll need to incorporate a link to the resource to ensure others can easily access it. To achieve this, you should insert a link within the **_index.md** file located in the **/content** folder. Begin by opening the file and clicking on the edit icon.
 
    [[https://github.com/TIT8/polimi-elettronica/blob/master/readme-media/file-edit.jpg|alt=edit]]  
 
@@ -56,7 +56,7 @@ In order to contribute to the collection, you will require a GitHub account. The
    ```
    Including a brief description and one or more links. If you're linking to an external resource, remember to include the asterisk that identifies such resources: `**(\*)**`.
    Proceed to make the **commit** exactly as described above, ensuring you use a meaningful name!
-4. Once you've finished adding changes, it's time to create a pull request. This notifies me that your additions are awaiting review, and I can integrate them into the page. Open the main repository and start a pull request.  
+4. Once you've completed the process of incorporating changes, it's time to initiate a **pull request**. This action informs me that your additions are ready for review, facilitating their integration into the page. Proceed by opening the main repository and start a pull request. 
 
    [[https://github.com/TIT8/polimi-elettronica/blob/master/readme-media/pull-request.jpg|alt=pull]]  
 
@@ -70,9 +70,9 @@ In order to contribute to the collection, you will require a GitHub account. The
 
 ### Adding Your Own File to the Collection
 
-If possible, **include the license in the file**, preferably on the first page. If you're unsure which license to use, you can use [the default](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en), with the statement "Released under Creative Commons CC-BY-NC-SA-4.0" along with a link to the license: https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en. If you can't insert it into the file, explicitly state the license in the **pull request**.
+If possible, **please ensure that the license is included within the file**, preferably placed on the first page. If you're uncertain about which license to apply, you can opt for [the default license](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en), and include the statement "This work is licensed under Creative Commons CC-BY-NC-SA-4.0" along with a hyperlink to the license: https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en. If incorporating the license directly into the file isn't feasible, kindly state the chosen license explicitly within the **pull request** description.
 
-The file's name should be something like `courseAuthor.pdf` or `courseFormularyAuthor.pdf`. If your contribution consists of multiple files, consider **creating a subfolder within the course's folder**.
+When naming the file, consider using a format like `courseAuthor.pdf` or `courseFormularyAuthor.pdf`. In the case of contributing multiple files, we suggest establishing a **subfolder within the course's directory** to organize the content effectively.
 
 <br>
 
