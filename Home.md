@@ -25,6 +25,7 @@ Within this repository, you'll encounter two categories of resources:
 - External content (links)
 
 Files encompass items such as notes, forms, and diagrams. They are usually included as files when the author hasn't already made them accessible on the internet through their personal platform. 
+
 Conversely, external content pertains to resources published by the author elsewhere and linked within the HTML page. External content can also be included as "mirror" files in case the original source becomes inaccessible. 
 **While prioritizing the original source as the primary link is recommended, it's advisable to keep files as mirrors.**
 
