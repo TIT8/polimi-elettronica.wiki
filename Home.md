@@ -12,35 +12,33 @@
 <br>
 
 ## Description
-This repository is the Hugo-based version of [valerionew](https://github.com/valerionew/triennale-electronics-polimi)'s repository. While the content is the same, there are some differences in how you can contribute to it compared to valerionew's repository. The structure of this wiki is the same as the README of valerionew's repository, so thanks [valerionew](https://github.com/valerionew).
+**This repository is the Hugo-based version of [valerionew](https://github.com/valerionew/triennale-electronics-polimi)'s repository**. While the content is the same, there are some differences in how you can contribute to it compared to valerionew's repository. The structure of this wiki is the same as the README of valerionew's repository, so thanks [valerionew](https://github.com/valerionew).
 
 In this wiki, you'll discover the instructions for contributing to this project. Are you here to add your notes? If so, please read below, and thank you once again!
 
 <br>
 
 ## Type of notes
-In this repo, there are two types of resources:
+Within this repository, you'll encounter two categories of resources:
 
-1. Files
-2. External content (links)
+Files
+External content (links)
+Files encompass items such as notes, forms, and diagrams. They are usually included as files when the author hasn't already made them accessible on the internet through their personal platform. Conversely, external content pertains to resources published by the author elsewhere and linked within the HTML page. External content can also be included as "mirror" files in case the original source becomes inaccessible. 
+**While prioritizing the original source as the primary link is recommended, it's advisable to keep files as mirrors.**
 
-Files can include items such as notes, forms, and diagrams. They are typically included as files when the author hasn't already made them available on the internet through their own space. 
-On the other hand, external content refers to resources published by the author elsewhere and linked within the HTML page. External content can also be included as "mirror" files in case the original source becomes unavailable. 
-**While it's always preferable to use the original source as the primary link, it's advised to save the files as mirrors.**
-
-The collection's files must be made available under open licenses. The repository's default license is Creative Commons BY-NC-SA 4.0, which applies unless otherwise specified and except for mirror files.
+All files in this collection need to be released under open licenses. The repository's default license is Creative Commons BY-NC-SA 4.0, which is applicable unless stated otherwise, except for mirror files.
 
 <br>
 
 ### General Instructions
 
-To contribute to the collection, you'll need a GitHub account. You'll have to create a **fork** of this repository, which is your editable personal copy. Once you've added your contribution, you'll need to create a **pull request** so that I can incorporate your changes into the main repository, from which the visible online page is generated.
+In order to contribute to the collection, you will require a GitHub account. The process involves creating a **fork** of this repository, which results in your own editable personal copy. After you've made your contribution, it's necessary to initiate a **pull request**. This enables me to integrate your modifications into the main repository, which in turn generates the visible online page.
 
-1. Fork the project. This will create your personal copy of this repository that you can modify.
+1. Create a fork of the project. This action will generate your individual copy of this repository, which you can then make modifications to:
 
    [[https://github.com/TIT8/polimi-elettronica/blob/master/readme-media/fork.jpg|alt=fork]]
 
-2. If you have files to add, use drag & drop: navigate to the course's subfolder and drag the files. You'll be asked to create a **commit**, which is the term for individual elementary changes to files in Git. Remember to give it a meaningful name! For more information, see [the section on files](#adding-your-own-file-to-the-collection).  
+2. If you have files to include, employ the drag-and-drop method: navigate to the subfolder related to the course and drag the files into the **/static** folder. Subsequently, you'll be prompted to make a **commit**, which refers to individual basic changes made to files within Git. Don't forget to provide it with a descriptive name! For additional insights, refer to [the section on files](#adding-your-own-file-to-the-collection).
 
    [[https://github.com/TIT8/polimi-elettronica/blob/master/readme-media/upload-commit.jpg|alt=commit]]
 
