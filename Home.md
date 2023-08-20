@@ -48,9 +48,13 @@ To contribute to the collection, you'll need a GitHub account. You'll have to cr
    Including a brief description and one or more links. If you're linking to an external resource, remember to include the asterisk that identifies such resources: `<b> (*) </b>`.
    Proceed to make the **commit** exactly as described above, ensuring you use a meaningful name!
 4. Once you've finished adding changes, it's time to create a pull request. This notifies me that your additions are awaiting review, and I can integrate them into the page. Open the main repository and start a pull request.  
+
    ![Pull-request](https://github.com/TIT8/polimi-elettronica/tree/master/readme-media/pull-request.jpg)  
+
    Here, you'll select "Compare across forks" and choose your fork as the _head repository_.  
+
    ![Compare](https://github.com/TIT8/polimi-elettronica/tree/master/readme-media/compare.jpg)  
+
    At this point, you can review your changes and proceed to open the pull request. The proposed changes will be checked, reviewed, and added to the main repository. After a few minutes, they will be available on the page: https://valerionew.github.io/triennale-electronics-polimi/
 
 ### Adding Your Own File to the Collection
