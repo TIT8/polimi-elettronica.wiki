@@ -7,6 +7,7 @@
 - [Description](#description)
 - [Type of notes](#type-of-notes)
 - [General Instructions](#general-instructions)
+- [How this site work](#how-this-site-work)
 - [Adding Your Own File to the Collection](#adding-your-own-file-to-the-collection)
 
 <br>
@@ -88,6 +89,16 @@ In order to contribute to the collection, you will require a GitHub account. The
 If possible, **please ensure that the license is included within the file**, preferably placed on the first page. If you're uncertain about which license to apply, you can opt for [the default license](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en), and include the statement "This work is licensed under Creative Commons CC-BY-NC-SA-4.0" along with a hyperlink to the license: https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en. If incorporating the license directly into the file isn't feasible, kindly state the chosen license explicitly within the **pull request** description.
 
 When naming the file, consider using a format like `courseAuthor.pdf` or `courseFormularyAuthor.pdf`. In the case of contributing multiple files, we suggest establishing a **subfolder within the course's directory** to organize the content effectively.
+
+<br>
+
+## How this site work
+
+Once the maintainer of the repository pushes the commit, the push will automatically trigger the Hugo workflows located in the [.github](https://github.com/TIT8/polimi-elettronica/tree/master/.github/workflows) folder. Presently, there is a configuration file named _hugo.yaml_, which instructs Github Actions on how to deploy the repository as a [GitHub Page](https://pages.github.com/). You can find a more detailed description of the correct procedure [here](https://gohugo.io/hosting-and-deployment/hosting-on-github/).
+
+If you're unfamiliar with Hugo, you can start your journey [here](https://gohugo.io/getting-started/). If you're already acquainted with it, you understand why **it's crucial for contributors not to modify any files in the repository other than those within the "content" and "static" directories**, unless it's for addressing specific issues related to Hugo's behavior.
+
+Finally, the **"public"** repository is intended solely for those who wish to view the HTML-generated code produced by Hugo. Modifying its contents will not alter the appearance of the GitHub Page.
 
 <br>
 
