@@ -53,7 +53,7 @@ To contribute to the collection, you'll need a GitHub account. You'll have to cr
 
    Here, you'll select "Compare across forks" and choose your fork as the _head repository_.  
 
-   [[https://github.com/TIT8/polimi-elettronica/tree/master/readme-media/compare.jpg|alt=compare]]  
+   [[https://github.com/TIT8/polimi-elettronica/blob/master/readme-media/compare.jpg|alt=compare]]  
 
    At this point, you can review your changes and proceed to open the pull request. The proposed changes will be checked, reviewed, and added to the main repository. After a few minutes, they will be available on the page: https://TIT8/polimi-elettronica
 
