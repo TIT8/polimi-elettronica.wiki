@@ -41,15 +41,13 @@ In order to contribute to the collection, you will require a GitHub account. The
 
    [[https://github.com/TIT8/polimi-elettronica/blob/master/wiki-media/fork.png|alt=fork]]
 
-2. If you have files to include, add them via the **button** on the GUI or employ the **drag-and-drop** method: navigate to the subfolder related to 
-   the course and drag the files into the **"static"** folder. Subsequently, you'll be prompted to make a **commit**, which refers to individual basic 
-   changes made to files within Git. Don't forget to provide it with a descriptive name! For additional insights, refer to [the section on files](#adding-your-own-file-to-the-collection).
+2. If you have files to include, add them via the **button** (as in the image below) on the GUI or employ the **drag-and-drop** method: navigate to the subfolder related to the course and drag the files into the **"static"** folder. Subsequently, you'll be prompted to make a **commit**, which refers to individual basic changes made to files within Git. Don't forget to provide it with a descriptive name! For additional insights, refer to [the section on files](#adding-your-own-file-to-the-collection).
 
    [[https://github.com/TIT8/polimi-elettronica/blob/master/wiki-media/static.png|alt=static]]  
 
    [[https://github.com/TIT8/polimi-elettronica/blob/master/wiki-media/add.png|alt=add]]  
 
-   - **WARNING: FILE AND FOLDER NAMES MUST NOT CONTAIN SPACES.** Instead, you can use underscores or connect words (as in the image below) for both your file and folder names. This applies to any files or folders you need to create, especially in cases where there are no existing notes for that specific subject. [Here](https://github.com/orgs/community/discussions/22534) you can find instruction on how to create a folder (**always in the "static" one) on Github.
+   - **WARNING: FILE AND FOLDER NAMES MUST NOT CONTAIN SPACES.** Instead, you can use underscores or connect words (as in the image below) for both your file and folder names. This applies to any files or folders you need to create, especially in cases where there are no existing notes for that specific subject. [Here](https://github.com/orgs/community/discussions/22534) you can find instruction on how to create a folder on Github.
 
    [[https://github.com/TIT8/polimi-elettronica/blob/master/wiki-media/upload-commit.png|alt=commit]]
 
