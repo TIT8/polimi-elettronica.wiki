@@ -34,6 +34,12 @@ All files in this collection need to be released under open licenses. The reposi
 
 <br>
 
+## Before starting
+
+If you are using [github.dev](https://github.dev/TIT8/polimi-elettronica) or vscode on your local machine and you have a Markdown extension installed, please consider temporarily disabling the extension. This precaution is necessary to prevent potential corruption of the "[_index.md](https://github.com/TIT8/polimi-elettronica/blob/master/content/_index.md)" file.
+
+<br>
+
 ## General instructions
 
 In order to contribute to the collection, you will require a GitHub account. The process involves creating a **fork** of this repository, which results in your own editable personal copy. After you've made your contribution, it's necessary to initiate a **pull request**. This enables me to integrate your modifications into the main repository, which in turn generates the visible online page.
