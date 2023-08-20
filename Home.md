@@ -36,15 +36,17 @@ In order to contribute to the collection, you will require a GitHub account. The
 
 1. Create a fork of the project. This action will generate your individual copy of this repository, which you can then make modifications to:
 
-   [[https://github.com/TIT8/polimi-elettronica/blob/master/readme-media/fork.jpg|alt=fork]]
+   [[https://github.com/TIT8/polimi-elettronica/blob/master/wiki-media/fork.jpg|alt=fork]]
 
 2. If you have files to include, employ the drag-and-drop method: navigate to the subfolder related to the course and drag the files into the **/static** folder. Subsequently, you'll be prompted to make a **commit**, which refers to individual basic changes made to files within Git. Don't forget to provide it with a descriptive name! For additional insights, refer to [the section on files](#adding-your-own-file-to-the-collection).
 
-   [[https://github.com/TIT8/polimi-elettronica/blob/master/readme-media/upload-commit.jpg|alt=commit]]
+   [[https://github.com/TIT8/polimi-elettronica/blob/master/wiki-media/static.png|alt=static]]  
+   [[https://github.com/TIT8/polimi-elettronica/blob/master/wiki-media/upload-commit.jpg|alt=commit]]
 
 3. Next, you'll need to incorporate a link to the resource to ensure others can easily access it. To achieve this, you should insert a link within the **_index.md** file located in the **/content** folder. Begin by opening the file and clicking on the edit icon.
 
-   [[https://github.com/TIT8/polimi-elettronica/blob/master/readme-media/file-edit.jpg|alt=edit]]  
+   [[https://github.com/TIT8/polimi-elettronica/blob/master/wiki-media/content.png|alt=content]]  
+   [[https://github.com/TIT8/polimi-elettronica/blob/master/wiki-media/file-edit.png|alt=edit]]  
 
    Find the section related to the course and add a line like:
    ```
@@ -63,11 +65,11 @@ In order to contribute to the collection, you will require a GitHub account. The
 
 4. Once you've completed the process of incorporating changes, it's time to initiate a **pull request**. This action informs me that your additions are ready for review, facilitating their integration into the page. Proceed by opening the main repository and start a pull request. 
 
-   [[https://github.com/TIT8/polimi-elettronica/blob/master/readme-media/pull-request.jpg|alt=pull]]  
+   [[https://github.com/TIT8/polimi-elettronica/blob/master/wiki-media/pull-request.jpg|alt=pull]]  
 
    Here, you'll select "Compare across forks" and choose your fork as the _head repository_.  
 
-   [[https://github.com/TIT8/polimi-elettronica/blob/master/readme-media/compare.jpg|alt=compare]]  
+   [[https://github.com/TIT8/polimi-elettronica/blob/master/wiki-media/compare.jpg|alt=compare]]  
 
    At this point, you can review your changes and proceed to open the pull request. The proposed changes will be checked, reviewed, and added to the main repository. After a few minutes, they will be available on the page: https://github.com/TIT8/polimi-elettronica/
 
