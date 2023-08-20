@@ -84,7 +84,7 @@ In order to contribute to the collection, you will require a GitHub account. The
 
 [[https://github.com/TIT8/polimi-elettronica/blob/master/wiki-media/copyright.png|alt=copyright]] 
 
-- When naming the file, consider using a format like `courseAuthor.pdf` or `courseFormularyAuthor.pdf`. In the case of contributing multiple files, we suggest establishing a **subfolder within the course's directory** to organize the content effectively. 
+- When naming the file, consider using a format like `courseAuthor.pdf` or `courseFormularyAuthor.pdf` (optional). In the case of contributing multiple files, we suggest establishing a **subfolder within the course's directory** to organize the content effectively. 
 
    **Please remember not to include spaces in the names; Markdown may not function as intended when creating links.**
 
