@@ -41,7 +41,7 @@ In order to contribute to the collection, you will require a GitHub account. The
 
    [[https://github.com/TIT8/polimi-elettronica/blob/master/wiki-media/fork.png|alt=fork]]
 
-2. If you have files to include, add them via the **button** (as in the image below) on the GUI or employ the **drag-and-drop** method: navigate to the subfolder related to the course and drag the files into the **"static"** folder. Subsequently, you'll be prompted to make a **commit**, which refers to individual basic changes made to files within Git. Don't forget to provide it with a descriptive name! For additional insights, refer to [the section on files](#adding-your-own-file-to-the-collection).
+2. If you have files to include, add them via the **button** (as in the image below) on the GUI or employ the **drag-and-drop** method: navigate to the subfolder related to the course and drag the files into the **"static/FOLDERNAME"** folder. Subsequently, you'll be prompted to make a **commit**, which refers to individual basic changes made to files within Git. Don't forget to provide it with a descriptive name! For additional insights, refer to [the section on files](#adding-your-own-file-to-the-collection).
 
    [[https://github.com/TIT8/polimi-elettronica/blob/master/wiki-media/static.png|alt=static]]  
 
