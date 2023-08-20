@@ -30,7 +30,7 @@ All files in this collection need to be released under open licenses. The reposi
 
 <br>
 
-### General Instructions
+## General Instructions
 
 In order to contribute to the collection, you will require a GitHub account. The process involves creating a **fork** of this repository, which results in your own editable personal copy. After you've made your contribution, it's necessary to initiate a **pull request**. This enables me to integrate your modifications into the main repository, which in turn generates the visible online page.
 
@@ -77,7 +77,7 @@ In order to contribute to the collection, you will require a GitHub account. The
 
 <br>
 
-### Adding Your Own File to the Collection
+## Adding Your Own File to the Collection
 
 If possible, **please ensure that the license is included within the file**, preferably placed on the first page. If you're uncertain about which license to apply, you can opt for [the default license](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en), and include the statement "This work is licensed under Creative Commons CC-BY-NC-SA-4.0" along with a hyperlink to the license: https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en. If incorporating the license directly into the file isn't feasible, kindly state the chosen license explicitly within the **pull request** description.
 
@@ -85,7 +85,7 @@ When naming the file, consider using a format like `courseAuthor.pdf` or `course
 
 <br>
 
-# Report Copyright Violation:
+## Report Copyright Violation:
 
 [![Copyright violation](https://img.shields.io/badge/copyright-violation-red?style=flat)](https://github.com/valerionew/triennale-electronics-polimi/issues/new?assignees=&labels=Copyright&template=report-copyright-violation.md)
 
