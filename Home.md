@@ -114,11 +114,11 @@ In order to contribute to the collection, you will require a GitHub account. The
 
 <br>
 
-## How this site work (only for curious)
+## How this website work (only for curious)
 
 Once the maintainer of the repository pushes the commit, the push will automatically trigger the Hugo workflows located in the [.github](https://github.com/TIT8/polimi-elettronica/tree/master/.github/workflows) folder. Presently, there is a configuration file named [_hugo.yaml_](https://github.com/TIT8/polimi-elettronica/blob/master/.github/workflows/hugo.yaml), which instructs Github Actions on how to deploy the repository as a [GitHub Page](https://pages.github.com/) (it will take 15/20 minutes). You can find a more detailed description of the correct procedure [here](https://gohugo.io/hosting-and-deployment/hosting-on-github/).
 
-In this way we have a static site freely hosted on Github, available at this [link](https://tit8.github.io/polimi-elettronica/).
+In this way we have a static website freely hosted on Github, available at this [link](https://tit8.github.io/polimi-elettronica/).
 
 If you're unfamiliar with Hugo, you can start your journey [here](https://gohugo.io/getting-started/). If you're already acquainted with it, you understand why **it's crucial for contributors not to modify any files in the repository other than those within the "content" and "static" directories**, unless it's for addressing specific issues related to Hugo's behavior.
 
