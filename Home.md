@@ -10,6 +10,16 @@ In this wiki, you'll discover the instructions for contributing to this project.
 
 <br>
 
+## Structure of the repo
+
+This repository contains files that will be displayed on the [web page](https://tit8.github.io/polimi-elettronica/). Contributors should navigate to the folder corresponding to the subject for which they have notes and then add their notes there. Once the changes are approved by the maintainers, the web page will be automatically updated and built.
+
+Inside the **"[static](https://github.com/TIT8/polimi-elettronica/tree/master/static)"** directory, you will discover a hierarchical structure of folders, one for each year. Within these year folders, you'll find additional folders dedicated to individual subjects (only those with available notes). If your subject does not exist, you have to create a new folder on Github (see below).
+
+This is where you should place your notes.
+
+<br>
+
 ## Type of notes
 Within this repository, you'll encounter two categories of resources:
 - Files
@@ -24,7 +34,7 @@ All files in this collection need to be released under open licenses. The reposi
 
 <br>
 
-## General Instructions
+## General instructions
 
 In order to contribute to the collection, you will require a GitHub account. The process involves creating a **fork** of this repository, which results in your own editable personal copy. After you've made your contribution, it's necessary to initiate a **pull request**. This enables me to integrate your modifications into the main repository, which in turn generates the visible online page.
 
@@ -38,12 +48,12 @@ In order to contribute to the collection, you will require a GitHub account. The
 
    [[https://github.com/TIT8/polimi-elettronica/blob/master/wiki-media/add.png|alt=add]]  
 
-   - **WARNING: FILE AND FOLDER NAMES MUST NOT CONTAIN SPACES.** Instead, you can use underscores or connect words (as in the image below) for both your file and folder names. This applies to any files or folders you need to create, especially in cases where there are no existing notes for that specific subject. [Here](https://github.com/orgs/community/discussions/22534) you can find instruction on how to create a folder on Github.
+   - **WARNING: FILE AND FOLDER NAMES MUST NOT CONTAIN SPACES.** Instead, you can use underscores or connect words (as in the image below) for both your file and folder names. This applies to any folders you need to create, especially in cases where there are no existing notes for that specific subject. [Here](https://github.com/orgs/community/discussions/22534) you can find instruction on how to create a folder on Github.
 
    [[https://github.com/TIT8/polimi-elettronica/blob/master/wiki-media/upload-commit.png|alt=commit]]
 
 3. Next, you'll need to incorporate a link to the resource to ensure others can easily access it. To achieve this, you should insert a link within the 
-   **"_index.md"** file located in the **"content"** folder. Begin by opening the file and clicking on the edit icon.
+   **"_index.md"** file located in the **"[content](https://github.com/TIT8/polimi-elettronica/tree/master/content)"** folder. Begin by opening the file and clicking on the edit icon.
 
    [[https://github.com/TIT8/polimi-elettronica/blob/master/wiki-media/content.png|alt=content]]  
 
