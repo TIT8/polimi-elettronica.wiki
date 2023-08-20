@@ -59,7 +59,7 @@ In order to contribute to the collection, you will require a GitHub account. The
 
    [[https://github.com/TIT8/polimi-elettronica/blob/master/wiki-media/file-edit.png|alt=edit]]  
 
-   Find the section related to the course and add a line like:
+   Find the section related to the course and add a line with Markdown code like:
    ```
    * Notes by _Mario Rossi_ - [Download](1/Chemistry/rossi-chemistry.pdf)
    ```
