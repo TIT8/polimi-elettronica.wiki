@@ -41,11 +41,13 @@ In order to contribute to the collection, you will require a GitHub account. The
 2. If you have files to include, employ the drag-and-drop method: navigate to the subfolder related to the course and drag the files into the **/static** folder. Subsequently, you'll be prompted to make a **commit**, which refers to individual basic changes made to files within Git. Don't forget to provide it with a descriptive name! For additional insights, refer to [the section on files](#adding-your-own-file-to-the-collection).
 
    [[https://github.com/TIT8/polimi-elettronica/blob/master/wiki-media/static.png|alt=static]]  
+
    [[https://github.com/TIT8/polimi-elettronica/blob/master/wiki-media/upload-commit.jpg|alt=commit]]
 
 3. Next, you'll need to incorporate a link to the resource to ensure others can easily access it. To achieve this, you should insert a link within the **_index.md** file located in the **/content** folder. Begin by opening the file and clicking on the edit icon.
 
    [[https://github.com/TIT8/polimi-elettronica/blob/master/wiki-media/content.png|alt=content]]  
+
    [[https://github.com/TIT8/polimi-elettronica/blob/master/wiki-media/file-edit.png|alt=edit]]  
 
    Find the section related to the course and add a line like:
