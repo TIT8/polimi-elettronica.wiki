@@ -78,15 +78,15 @@ In order to contribute to the collection, you will require a GitHub account. The
 
 ## Adding Your Own File to the Collection
 
-If possible, **please ensure that the license is included within the file**, preferably placed on the first page. If you're uncertain about which license to apply, you can opt for [the default license](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en), and include the statement "This work is licensed under Creative Commons CC-BY-NC-SA-4.0" along with a hyperlink to the license: https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en. 
+- If possible, **please ensure that the license is included within the file**, preferably placed on the first page. If you're uncertain about which license to apply, you can opt for [the default license](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en), and include the statement "This work is licensed under Creative Commons CC-BY-NC-SA-4.0" along with a hyperlink to the license: https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en. 
 
-If incorporating the license directly into the file isn't feasible, kindly state the chosen license explicitly within the **pull request** description (place an "x" in the selected checkbox, which is automatically displayed while 'pull-requesting').
+   If incorporating the license directly into the file isn't feasible, kindly state the chosen license explicitly within the **pull request** description (place an "x" in the selected checkbox, which is automatically displayed while 'pull-requesting').
 
 [[https://github.com/TIT8/polimi-elettronica/blob/master/wiki-media/copyright.png|alt=copyright]] 
 
-When naming the file, consider using a format like `courseAuthor.pdf` or `courseFormularyAuthor.pdf`. In the case of contributing multiple files, we suggest establishing a **subfolder within the course's directory** to organize the content effectively. 
+- When naming the file, consider using a format like `courseAuthor.pdf` or `courseFormularyAuthor.pdf`. In the case of contributing multiple files, we suggest establishing a **subfolder within the course's directory** to organize the content effectively. 
 
-**Please remember not to include spaces in the names; Markdown may not function as intended when creating links.**
+   **Please remember not to include spaces in the names; Markdown may not function as intended when creating links.**
 
 <br>
 
