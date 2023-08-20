@@ -42,7 +42,7 @@ In order to contribute to the collection, you will require a GitHub account. The
 
    [[https://github.com/TIT8/polimi-elettronica/blob/master/readme-media/upload-commit.jpg|alt=commit]]
 
-3. Next, you'll need to incorporate a link to the resource to ensure others can easily access it. To achieve this, you should insert a link within the _index.md file located in the /content folder. Begin by opening the file and clicking on the edit icon.
+3. Next, you'll need to incorporate a link to the resource to ensure others can easily access it. To achieve this, you should insert a link within the **_index.md** file located in the ==/content== folder. Begin by opening the file and clicking on the edit icon.
 
    [[https://github.com/TIT8/polimi-elettronica/blob/master/readme-media/file-edit.jpg|alt=edit]]  
 
