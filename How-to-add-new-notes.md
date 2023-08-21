@@ -138,6 +138,6 @@ Finally, the **"[public](https://github.com/TIT8/polimi-elettronica/tree/master/
 
 ## Report Copyright Violation
 
-[![Copyright violation](https://img.shields.io/badge/copyright-violation-red?style=flat)](https://github.com/valerionew/triennale-electronics-polimi/issues/new?assignees=&labels=Copyright&template=report-copyright-violation.md)
+[![Copyright violation](https://img.shields.io/badge/copyright-violation-red?style=flat)](https://github.com/tit8/polimi-elettronica/issues/new?assignees=&labels=Copyright&template=report-copyright-violation.md)
 
 [Open an issue](https://github.com/TIT8/polimi-elettronica/issues/new?assignees=&labels=Copyright&template=report-copyright-violation.md)
