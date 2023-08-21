@@ -1,0 +1,2 @@
+- [How to add new notes](https://github.com/TIT8/polimi-elettronica/wiki/How-to-add-new-notes)
+- [How to change the look of the webpage](https://github.com/TIT8/polimi-elettronica/wiki/How-to-change-the-look-of-the-webpage)
