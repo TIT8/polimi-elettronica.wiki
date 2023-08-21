@@ -1,0 +1,1 @@
+This wiki is only intended for who knows Markdown 
