@@ -123,6 +123,8 @@ In this way we have a static website freely hosted on Github, available at this 
 
 If you're unfamiliar with Hugo, you can start your journey [here](https://gohugo.io/getting-started/). If you're already acquainted with it, you understand why **it's crucial for contributors not to modify any files in the repository other than those within the "content" and "static" directories**, unless it's for addressing specific issues related to Hugo's behavior.
 
+For those familiar with Hugo, **this website is quite basic**. It consists of just the [single.html](https://gohugo.io/templates/single-page-templates/) file using the Bear theme. Perhaps in the future, there will be improvements such as organizing the initial part along with the table of contents into the [list.html](https://gohugo.io/templates/lists/), allowing for easier access to the notes from there.
+
 Finally, the **"[public](https://github.com/TIT8/polimi-elettronica/tree/master/public)"** repository is intended solely for those who wish to view the HTML-generated code produced by Hugo. Modifying its contents will not alter the appearance of the GitHub Page.
 
 <br>
