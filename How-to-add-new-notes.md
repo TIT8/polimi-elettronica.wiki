@@ -127,9 +127,3 @@ In this way we have a static website freely hosted on Github, available at this 
 If you're unfamiliar with Hugo, you can start your journey [here](https://gohugo.io/getting-started/). If you're already acquainted with it, you understand why **it's crucial for contributors not to modify any files in the repository other than those within the "content" and "static" directories**, unless it's for addressing specific issues related to Hugo's behavior.
 
 Finally, the **"[public](https://github.com/TIT8/polimi-elettronica/tree/master/public)"** repository is intended solely for those who wish to view the HTML-generated code produced by Hugo. Modifying its contents will not alter the appearance of the GitHub Page.
-
-<br>
-
-## [Report Copyright Violation](https://github.com/tit8/polimi-elettronica/issues/new?assignees=&labels=Copyright&template=report-violazione-di-copyright.md)
-
-[![Copyright violation](https://img.shields.io/badge/copyright-violation-red?style=flat)](https://github.com/tit8/polimi-elettronica/issues/new?assignees=&labels=Copyright&template=report-violazione-di-copyright.md)
