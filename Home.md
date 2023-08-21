@@ -14,7 +14,7 @@ In this wiki, you'll discover the instructions for contributing to this project.
 
 For those unfamiliar with Hugo, the [_index.md](https://github.com/TIT8/polimi-elettronica/blob/master/content/_index.md) file in the [content](https://github.com/TIT8/polimi-elettronica/tree/master/content) folder will be translated by Hugo into an [index.html](https://github.com/TIT8/polimi-elettronica/blob/master/public/index.html) file within the [public](https://github.com/TIT8/polimi-elettronica/tree/master/public) folder, serving as the webpage.
 
-For those familiar with Hugo, **this website appears to be quite basic**. All the content from **_index.md**  will be "templated" into the [single.html](https://gohugo.io/templates/single-page-templates/) file of the Bear theme. There might be future improvements, such as organizing the entire **_index.md** in more markdown files, using the [list.html](https://gohugo.io/templates/lists/) template. This would allow for easier access to the notes directly from there.
+For those familiar with Hugo, **this website appears to be quite basic**. All the content from **_index.md**  will be "templated" into the [single.html](https://gohugo.io/templates/single-page-templates/) file of the Bear theme. There might be future improvements, such as organizing the entire **_index.md** in multiple markdown files, using the [list.html](https://gohugo.io/templates/lists/) template. This would allow for easier access to the notes directly from there.
 
 <br>
 
