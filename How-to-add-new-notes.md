@@ -72,7 +72,7 @@ In order to contribute to the collection, you will require a GitHub account. The
 
    [[https://github.com/TIT8/polimi-elettronica/blob/master/wiki-media/file-edit.png|alt=edit]]  
 
-   Find the section related to the course and add a line with Markdown code like:
+   #### Find the section related to the course and add a line with Markdown code like:
    ```
    ### Chemistry (only if does not exist)
 
@@ -118,7 +118,7 @@ In order to contribute to the collection, you will require a GitHub account. The
 
 - When naming the file, consider using a format like `courseAuthor.pdf` or `courseFormularyAuthor.pdf` (mainly to have different names for the added files). 
 
-- In the case of contributing multiple files, we suggest establishing a **subfolder within the course's directory** to organize the content effectively. Then be consistent with the link in the markdown index.
+- In the case of contributing multiple files, we suggest establishing a **subfolder within the course's directory** to organize the content effectively. Then be consistent with the link in the markdown index (as said at point [3](#find-the-section-related-to-the-course-and-add-a-line-with-Markdown-code-like)).
 
    ***Please remember not to include spaces in the names; Markdown may not function as intended when creating links.***
 
