@@ -3,15 +3,22 @@
 
 <br>
 
-## Description
+## Introduction
 **This repository is the Hugo-based version of [valerionew](https://github.com/valerionew/triennale-electronics-polimi)'s repository** and it uses the [Bear](https://github.com/janraasch/hugo-bearblog) theme. While the content is the same, there are some differences in how you can contribute to it compared to valerionew's repository. The structure of this wiki is the same as the README of valerionew's repository, so thanks [valerionew](https://github.com/valerionew).
 
 In this wiki, you'll discover the instructions for contributing to this project. Are you here to add your notes? If so, please read below and thank you!
 
 <br>
 
-## Structure of the repo
+## Description
 
+For those familiar with Hugo, **this website appears to be quite basic**. All the content from [_index.md](https://github.com/TIT8/polimi-elettronica/blob/master/content/_index.md) in the [content](https://github.com/TIT8/polimi-elettronica/tree/master/content) folder will be "templated" into the [single.html](https://gohugo.io/templates/single-page-templates/) file of the Bear theme. There might be future improvements, such as organizing the initial section along with the table of contents using the [list.html](https://gohugo.io/templates/lists/) template. This would allow for easier access to the notes directly from there.
+
+For those unfamiliar with Hugo, the [_index.md](https://github.com/TIT8/polimi-elettronica/blob/master/content/_index.md) file will be translated by Hugo into an index.html file within the [public](https://github.com/TIT8/polimi-elettronica/tree/master/public) folder, serving as the webpage.
+
+<br>
+
+## Structure of the repo
 This repository contains files that will be displayed on the [web page](https://tit8.github.io/polimi-elettronica/). Contributors should navigate to the folder corresponding to the subject for which they have notes and then add their notes there. Once the changes are approved by the maintainers, the web page will be automatically updated and built.
 
 Inside the **"[static](https://github.com/TIT8/polimi-elettronica/tree/master/static)"** directory, you will discover a hierarchical structure of folders, one for each year. Within these year folders, you'll find additional folders dedicated to individual subjects (only those with available notes). If your subject does not exist, you have to create a new folder on Github (see below).
@@ -122,8 +129,6 @@ Once the maintainer of the repository pushes the commit, the push will automatic
 In this way we have a static website freely hosted on Github, available at this [link](https://tit8.github.io/polimi-elettronica/).
 
 If you're unfamiliar with Hugo, you can start your journey [here](https://gohugo.io/getting-started/). If you're already acquainted with it, you understand why **it's crucial for contributors not to modify any files in the repository other than those within the "content" and "static" directories**, unless it's for addressing specific issues related to Hugo's behavior.
-
-For those familiar with Hugo, **this website is quite basic**. It consists of just the [single.html](https://gohugo.io/templates/single-page-templates/) file using the Bear theme. Perhaps in the future, there will be improvements such as organizing the initial part along with the table of contents into the [list.html](https://gohugo.io/templates/lists/), allowing for easier access to the notes from there.
 
 Finally, the **"[public](https://github.com/TIT8/polimi-elettronica/tree/master/public)"** repository is intended solely for those who wish to view the HTML-generated code produced by Hugo. Modifying its contents will not alter the appearance of the GitHub Page.
 
