@@ -1,8 +1,6 @@
 # Welcome!
 ![contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat)
 
-<br>
-
 ## Introduction
 **This repository is the Hugo-based version of [valerionew](https://github.com/valerionew/triennale-electronics-polimi)'s repository** and it uses the [Bear](https://github.com/janraasch/hugo-bearblog) theme. While the content is the same, there are some differences in how you can contribute to it compared to valerionew's repository. The structure of this wiki is the same as the README of valerionew's repository, so thanks [valerionew](https://github.com/valerionew).
 
