@@ -1,7 +1,7 @@
 # Welcome!
 [[[https://github.com/TIT8/polimi-elettronica/blob/master/wiki-media/polimi.png|alt=polimi]]](https://www.polimi.it/en)
 
-## Introduction
+## Introduction to the course notes repository
 **This repository is the Hugo-based version of [valerionew's repository](https://github.com/valerionew/triennale-elettronica-polimi)** and it uses the [Bear](https://github.com/janraasch/hugo-bearblog) theme. While the content is the same, there are some differences in how you can contribute to it compared to valerionew's repository. The structure of this wiki is the same as the README of valerionew's repository, so thanks [valerionew](https://github.com/valerionew).
 
 In this wiki, you'll discover the instructions for contributing to this project. Are you here to add your notes? If so, please read below and thank you!
