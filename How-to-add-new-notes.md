@@ -37,7 +37,7 @@ Files encompass items such as notes, forms, and diagrams. They are usually inclu
 Conversely, external content pertains to resources published by the author elsewhere and linked within the HTML page. External content can also be included as "mirror" files in case the original source becomes inaccessible. 
 **While prioritizing the original source as the primary link is recommended, it's advisable to keep files as mirrors.**
 
-All files in this collection need to be released under open licenses. The repository's default license is Creative Commons BY-NC-SA 4.0, which is applicable unless stated otherwise, except for mirror files.
+All files in this collection need to be released under open licenses. The repository's default license is [Creative Commons BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), which is applicable unless stated otherwise, except for mirror files.
 
 <br>
 
