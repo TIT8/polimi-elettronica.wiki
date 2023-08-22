@@ -1,4 +1,4 @@
-# Welcome!
+# Welcome to the polimi-elettronica wiki!
 [[[https://github.com/TIT8/polimi-elettronica/blob/master/wiki-media/polimi.png|alt=polimi]]](https://www.polimi.it/en)  &emsp;  &emsp; [[[https://github.com/TIT8/polimi-elettronica/blob/master/wiki-media/electronics.png|alt=electronics]]](https://www.ingindinf.polimi.it/en/1/teaching/educational-offer)
 
 ## Introduction to the course notes repository
