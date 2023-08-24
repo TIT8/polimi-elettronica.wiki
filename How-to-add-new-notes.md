@@ -41,9 +41,20 @@ All files in this collection need to be released under open licenses. The reposi
 
 <br>
 
+## Prerequisites
+
+In order to contribute to the collection, you have two options:
+
+- 
+
+- 
+
+
+<br>
+
 ## General instructions
 
-In order to contribute to the collection, you will require a GitHub account. The process involves creating a **fork** of this repository, which results in your own editable personal copy. After you've made your contribution, it's necessary to initiate a **pull request**. This enables me to integrate your modifications into the main repository, which in turn generates the visible online page.
+The process involves creating a **fork** of this repository, which results in your own editable personal copy. After you've made your contribution, it's necessary to initiate a **pull request**. This enables me to integrate your modifications into the main repository, which in turn generates the visible online page.
 
 1. Create a fork of the project. This action will generate your individual copy of this repository, which you can then make modifications to:
 
