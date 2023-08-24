@@ -41,18 +41,18 @@ All files in this collection need to be released under open licenses. The reposi
 
 <br>
 
-## Prerequisites
+## General instructions
 
 To contribute to the collection, you have two options:
 
-- If you don't already have one, create a [Github Account](https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F&source=header-home) and follow the steps outlined in the [section below](#general-instructions) to make a pull request. ***This will greatly assist me in validating your contribution.***
+- If you don't already have one, create a [Github Account](https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F&source=header-home) and follow the steps outlined in the [section below](#how-to-make-the-pull-request) to make a pull request. ***This will greatly assist me in validating your contribution.***
 
 - Alternatively, you can reach out to me via [email](https://polimi-electronics.netlify.app/contact/#e-mail-me), and together we can determine the most suitable method for exchanging the note's files/links to be added on the website.
 
 
 <br>
 
-## General instructions
+## How to make the pull request
 
 The process involves creating a **fork** of this repository, which results in your own editable personal copy. After you've made your contribution, it's necessary to initiate a **pull request**. This enables me to integrate your modifications into the main repository, which in turn generates the visible online page.
 
