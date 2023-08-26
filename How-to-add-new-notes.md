@@ -49,7 +49,6 @@ To contribute to the collection, you have two options:
 
 - Alternatively, you can reach out to me via [email](https://polimi-electronics.netlify.app/contact/#e-mail-me), and together we can determine the most suitable method for exchanging the note's files/links to be added on the website.
 
-
 <br>
 
 ## How to make the pull request
