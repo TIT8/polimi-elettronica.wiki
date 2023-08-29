@@ -18,7 +18,6 @@ You need to read the [basis on adding new notes](https://github.com/TIT8/polimi-
 
 ```
 * Notes by _Mario Rossi_ - [Folder](https://github.com/TIT8/polimi-elettronica/tree/master/static/YEAR/SUBJECT/YOUR_FOLDER/)
-
 ```
 
 
