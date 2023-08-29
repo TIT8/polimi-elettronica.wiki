@@ -1,3 +1,25 @@
 ## Prerequisites
 
 You need to read the [basis on adding new notes](https://github.com/TIT8/polimi-elettronica/wiki/How-to-add-new-notes)
+
+<br>
+
+## Instruction (we are on your fork of this repo)
+
+1. Create a folder in the subject you want to contribute (in the [static folder](https://github.com/TIT8/polimi-elettronica/tree/master/static).
+
+2. Within that folder add your notes (via drag and drop or clone-add-push on your local machine).
+
+3. Commit the changes.
+
+4. Now go on the file [_index.md](https://github.com/TIT8/polimi-elettronica/blob/master/content/_index.md) and make changes similar as explained from point 3 in the [principal page](https://github.com/TIT8/polimi-elettronica/wiki/How-to-add-new-notes#how-to-make-the-pull-request).
+
+5. In the section of the file where you want to add the new folder, you have to put a link to the folder with a Markdown code like below:
+
+```
+* Notes by _Mario Rossi_ - [Folder](https://github.com/TIT8/polimi-elettronica/tree/master/static/YEAR/SUBJECT/YOUR_FOLDER/)
+```
+
+changing year, subject and your_folder accordingly with your intent.
+
+NOTE: YOU HAVE TO CREATE ALSO THE SUBJECT FOLDER IF DOES NOT EXIST ALREADY (not on all subject we have notes)
