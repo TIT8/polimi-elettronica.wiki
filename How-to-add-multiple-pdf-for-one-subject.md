@@ -24,6 +24,8 @@ You need to read the [basis on adding new notes](https://github.com/TIT8/polimi-
 
     NOTE: YOU HAVE TO CREATE ALSO THE SUBJECT FOLDER IF DOES NOT EXIST ALREADY (not on all subject we have notes)
 
+6. Make the pull request to this repo (and if you want, you can [test your changes](https://github.com/TIT8/polimi-elettronica/wiki/Testing-changes)).
+
 <br>
 
 ## ZIP folder
