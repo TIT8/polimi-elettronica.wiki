@@ -22,7 +22,8 @@ You need to read the [basis on adding new notes](https://github.com/TIT8/polimi-
 
     changing YEAR, SUBJECT and YOUR_FOLDER accordingly with your intent. [Here](https://github.com/TIT8/polimi-elettronica/tree/master/static/1/Informatica/TemiDEsameRisolti) an example.
 
-    NOTE: YOU HAVE TO CREATE ALSO THE SUBJECT FOLDER IF DOES NOT EXIST ALREADY (not on all subject we have notes)
+    **NOTE: YOU HAVE TO CREATE ALSO THE SUBJECT FOLDER IF DOES NOT EXIST ALREADY** (not on all subject we have notes, 
+unfortunately)
 
 6. Make the pull request to this repo (and if you want, you can [test your changes](https://github.com/TIT8/polimi-elettronica/wiki/Testing-changes)).
 
