@@ -136,6 +136,8 @@ On your Github pull request page, the **Netlify bot provides a preview link to t
 
 For those more experienced, another option is to clone the repository. Using the latest version of Hugo, you can then test the website on your localhost to evaluate your changes even before creating a pull request.
 
+See [here](https://github.com/TIT8/polimi-elettronica/pull/8) for example.
+
 <br>
 
 ## How this website work (only for curious)
