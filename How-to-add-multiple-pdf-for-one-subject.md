@@ -6,7 +6,7 @@ You need to read the [basis on adding new notes](https://github.com/TIT8/polimi-
 
 ## Instruction (we are on your fork of this repo)
 
-1. Create a folder in the subject you want to contribute (in the [static folder](https://github.com/TIT8/polimi-elettronica/tree/master/static).
+1. Create a folder in the subject you want to contribute (in the [static folder](https://github.com/TIT8/polimi-elettronica/tree/master/static)).
 
 2. Within that folder add your notes (via drag and drop or clone-add-push on your local machine).
 
