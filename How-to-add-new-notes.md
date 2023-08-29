@@ -132,7 +132,7 @@ The process involves creating a **fork** of this repository, which results in yo
 
 ## How to see if my changes are correct and do not break the website
 
-Within the pull request section of GitHub, the Netlify bot provides a preview link to the webpage shortly after you've submitted the pull request, usually within a few minutes. Click on this link to test the website. If you encounter any errors, you can make the necessary adjustments to your pull request.
+On your Github pull request page, the **Netlify bot provides a preview link to the webpage** shortly after you've submitted the pull request, usually within a few minutes. Click on this link to test the website. If you encounter any errors, you can make the necessary adjustments to your pull request.
 
 For those more experienced, another option is to clone the repository. Using the latest version of Hugo, you can then test the website on your localhost to evaluate your changes even before creating a pull request.
 
