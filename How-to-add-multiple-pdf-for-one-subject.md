@@ -31,4 +31,4 @@ unfortunately)
 
 ## ZIP folder
 
-If your folder is a zip file, it is treated as a single file. So the [principal wiki page](https://github.com/TIT8/polimi-elettronica/wiki/How-to-add-new-notes#how-to-make-the-pull-request) will give you hints, just use the `.zip` extensions at the end of the file name instead of `.pdf` obviously. 
+If your folder is a zip file, it is treated as a single file. So the [principal wiki page](https://github.com/TIT8/polimi-elettronica/wiki/How-to-add-new-notes#how-to-make-the-pull-request) will give you hints, just use, in the **_index.md**, the `.zip` extensions at the end of the file name instead of `.pdf` obviously. 
