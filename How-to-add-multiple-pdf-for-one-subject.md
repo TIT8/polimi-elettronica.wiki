@@ -24,4 +24,8 @@ You need to read the [basis on adding new notes](https://github.com/TIT8/polimi-
 
     NOTE: YOU HAVE TO CREATE ALSO THE SUBJECT FOLDER IF DOES NOT EXIST ALREADY (not on all subject we have notes)
 
-6. If your folder is a zip file, it is treated as a single file so the [principal wiki page](https://github.com/TIT8/polimi-elettronica/wiki/How-to-add-new-notes#how-to-make-the-pull-request) will give you hints, just use the `.zip` extensions at the end of the file name instead of `.pdf` obviously. 
+<br>
+
+## ZIP folder
+
+If your folder is a zip file, it is treated as a single file so the [principal wiki page](https://github.com/TIT8/polimi-elettronica/wiki/How-to-add-new-notes#how-to-make-the-pull-request) will give you hints, just use the `.zip` extensions at the end of the file name instead of `.pdf` obviously. 
