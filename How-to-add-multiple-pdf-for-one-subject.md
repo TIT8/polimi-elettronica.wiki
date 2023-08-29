@@ -12,7 +12,7 @@ You need to read the [basis on adding new notes](https://github.com/TIT8/polimi-
 
 3. Commit the changes.
 
-4. Now go on the file [_index.md](https://github.com/TIT8/polimi-elettronica/blob/master/content/_index.md) and make changes similar as explained from point 3 in the [principal page](https://github.com/TIT8/polimi-elettronica/wiki/How-to-add-new-notes#how-to-make-the-pull-request).
+4. Now go on the file **_index.md** and make changes similar as explained from point 3 in the [principal page](https://github.com/TIT8/polimi-elettronica/wiki/How-to-add-new-notes#how-to-make-the-pull-request).
 
 5. In the section of the file where you want to add the new folder, you have to put a link to the folder with a Markdown code like below:
 
