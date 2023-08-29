@@ -130,6 +130,14 @@ The process involves creating a **fork** of this repository, which results in yo
 
 <br>
 
+## How to see if my changes are correct and do not break the website
+
+Within the pull request section of GitHub, the Netlify bot provides a preview link to the webpage shortly after you've submitted the pull request, usually within a few minutes. Click on this link to test the website. If you encounter any errors, you can make the necessary adjustments to your pull request.
+
+For those more experienced, another option is to clone the repository. Using the latest version of Hugo, you can then test the website on your localhost to evaluate your changes even before creating a pull request.
+
+<br>
+
 ## How this website work (only for curious)
 
 Once the maintainer of the repository pushes the commit, the push will automatically trigger the Hugo workflows located in the [.github](https://github.com/TIT8/polimi-elettronica/tree/master/.github/workflows) folder. Presently, there is a configuration file named [_hugo.yaml_](https://github.com/TIT8/polimi-elettronica/blob/master/.github/workflows/hugo.yaml), which instructs Github Actions on how to deploy the repository as a [GitHub Page](https://pages.github.com/) (it will take 15/20 minutes). You can find a more detailed description of the correct procedure [here](https://gohugo.io/hosting-and-deployment/hosting-on-github/). 
