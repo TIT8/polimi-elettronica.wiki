@@ -110,7 +110,7 @@ The process involves creating a **fork** of this repository, which results in yo
    At this point, you can review your changes and proceed to open the pull request. The proposed changes will be checked, reviewed, and added to the 
    main repository. After a few minutes, they will be available on the page: https://github.com/TIT8/polimi-elettronica/
 
-5. But if my notes on one subject are multiple pdf file, how can I add all of them in the website? Please in this case go [here]()
+5. **However, if my notes for a single subject are contained within multiple PDF files, how can I upload and display all of them on the website? In this scenario, please refer to this [section]()**.
 
 <br>
 
