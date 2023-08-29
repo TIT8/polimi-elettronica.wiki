@@ -89,7 +89,7 @@ The process involves creating a **fork** of this repository, which results in yo
    * Formulary by _Mario Rossi_ - [Direct Link](https://external-link.com/resource) - [Mirror](1/Chemistry/formulary.pdf]) **(\*)**
    ```
 
-   - **WARNING: YOU DON'T HAVE TO WRITE ```[Download](static/1/Chemistry/rossi-chemistry.pdf)```, because Hugo will put **"static/"** for you in the link, you have to write only the relative path from the "static" folder !**  
+   - **WARNING: YOU DON'T HAVE TO WRITE ```[Download](static/1/Chemistry/rossi-chemistry.pdf)```, because Hugo will take care of that, you have to write only the relative path from the "static" folder !**  
 
    - If you're linking to an external resource, remember to include the asterisk that identifies such resources: `**(\*)**`.
    Proceed to make the **commit** exactly as described above, ensuring you use a meaningful name!
