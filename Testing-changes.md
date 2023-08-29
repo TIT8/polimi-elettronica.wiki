@@ -1,3 +1,3 @@
-1. Make a pull request and see immediately the changes via the preview page built by Netlify bot
+- Make a pull request and see immediately the changes via the preview page built by Netlify bot in the pull request page (Netlify bot does not work on your fork).
 
-2. Clone the repo and via the `hugo server` command in the repo test the webpage in your localhost
+- Clone the repo and via the `hugo server` command in the repo test the webpage in your localhost (for experts).
