@@ -16,11 +16,10 @@ You need to read the [basis on adding new notes](https://github.com/TIT8/polimi-
 
 5. In the section of the file where you want to add the new folder, you have to put a link to the folder with a Markdown code like below:
 
-```
-* Notes by _Mario Rossi_ - [Folder](https://github.com/TIT8/polimi-elettronica/tree/master/static/YEAR/SUBJECT/YOUR_FOLDER/)
-```
+    ```
+    * Notes by _Mario Rossi_ - [Folder](https://github.com/TIT8/polimi-elettronica/tree/master/static/YEAR/SUBJECT/YOUR_FOLDER/)
+    ```
 
-
-    changing year, subject and your_folder accordingly with your intent.
+    changing year, subject and your_folder accordingly with your intent. [Here](https://github.com/TIT8/polimi-elettronica/tree/master/static/1/Informatica/TemiDEsameRisolti) an example.
 
 NOTE: YOU HAVE TO CREATE ALSO THE SUBJECT FOLDER IF DOES NOT EXIST ALREADY (not on all subject we have notes)
