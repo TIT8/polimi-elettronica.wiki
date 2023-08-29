@@ -4,7 +4,7 @@ You need to read the [basis on adding new notes](https://github.com/TIT8/polimi-
 
 <br>
 
-## Instructions for Contribution (within your fork of this repo)
+## Instructions (within your fork of this repo)
 
 1. Begin by creating a folder within the subject area to which you wish to contribute. You have locate this folder in the **"static folder"**.
 
