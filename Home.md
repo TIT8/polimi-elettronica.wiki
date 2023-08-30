@@ -7,4 +7,4 @@
 
 ### [Testing changes](https://github.com/TIT8/polimi-elettronica/wiki/Testing-changes)
 
-<br>
+
