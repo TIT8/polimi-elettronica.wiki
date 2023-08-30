@@ -32,3 +32,5 @@ You need to read the [basis on adding new notes](https://github.com/TIT8/polimi-
 ## Handling ZIP Folders
 
 If your contribution involves a folder in ZIP format, please note that it is treated as a single file. As outlined in the [main wiki page](https://github.com/TIT8/polimi-elettronica/wiki/How-to-add-new-notes#how-to-make-the-pull-request), follow the instructions provided but append the `.zip` extension to the file name in the **_index.md** file instead of using `.pdf`, as is appropriate.
+
+<br>
